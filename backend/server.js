@@ -4,7 +4,7 @@ const ConnecttoDB = require("./src/config/database")
 
 ConnecttoDB();
 app.listen(3000,()=>{
-    console.log("port about to starting...")
+    console.log("port 3000 about to starting...")
 }) 
 
 
